@@ -1,0 +1,38 @@
+-i https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cu124
+--extra-index-url https://download.pytorch.org/whl/nightly/cu124
+torch==2.6.0
+torchvision==0.21.0
+torchaudio==2.6.0
+
+datasets
+bioc
+tqdm
+transformers>=4.45,<5
+flair==0.15.1
+pynvml
+pyRAPL
+pandas
+psutil
+pymongo
+networkx
+python-dotenv
+tokenizers
+huggingface_hub
+safetensors
+pyarrow
+fbgemm-gpu-genai>=1.2.0
+pandasql
+sqlalchemy
+Jinja2
+openpyxl
+
+numpy
+scipy
+
+# Optional: SciSpacy + spaCy können bei Python <=3.12 manuell installiert werden.
+# Auf 3.13+ nutzen wir standardmäßig den Segtok-Fallback aus dem Code.
+
+# sen_core_sci_sm @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_sm-0.5.4.tar.gz
+# en_core_sci_md @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_md-0.5.4.tar.gz
+# en_core_sci_scibert @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_scibert-0.5.4.tar.gz
